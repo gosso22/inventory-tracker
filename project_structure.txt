@@ -1,0 +1,9 @@
+inventory_tracker/
+├── main.py              # Entry point and CLI commands
+├── database.py          # SQLite database setup and operations
+├── models.py            # Data models for inventory items
+├── ui.py                # Rich UI components and styling
+├── utils.py             # Utility functions and animations
+├── config.py            # Configuration settings
+└── data/
+    └── inventory.db     # SQLite database file
